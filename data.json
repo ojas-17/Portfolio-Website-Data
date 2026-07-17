@@ -1,0 +1,18 @@
+{
+    "Sections": [
+        {
+            "Name": "Home",
+            "DisplayMessage1": "Software Developer",
+            "DisplayMessage2": "Software Developer"
+        },
+        {
+            "Name": "About"
+        },
+        {
+            "Name": "Projects"
+        },
+        {
+            "Name": "Contact"
+        }
+    ]
+}
