@@ -3,10 +3,39 @@
         {
             "Name": "Home",
             "DisplayMessage1": "Software Developer",
-            "DisplayMessage2": "Software Developer"
+            "DisplayMessage2": "Hi, Im Ojas from Bangalore"
         },
         {
-            "Name": "About"
+            "Name": "About",
+            "DisplayMessage1": "An enthusiast looking to start a career as an entry-level software engineer or developer in a well-reputed firm. Working on Web dev, data structures and C++. Passionate about new technologies and implementing new ideas.",
+            "Sections": [
+                {
+                    "SectionName": "Technical Skills",
+                    "Values": [
+                        "C/C++",
+                        "HTML/CSS/Javascript",
+                        "MERN Stack",
+                        "SQL",
+                        "Python"
+                    ]
+                },
+                {
+                    "SectionName": "Soft Skills",
+                    "Values": [
+                        "Teamwork",
+                        "Problem-Solving",
+                        "Adaptability",
+                        "Time Management"
+                    ]
+                },
+                {
+                    "SectionName": "Education",
+                    "Values": [
+                        "2019 - Completed 10th from Kendriya Vidyalaya",
+                        "2021 - Completed 12th from Narayana e-Techno School"
+                    ]
+                }
+            ]
         },
         {
             "Name": "Projects"
