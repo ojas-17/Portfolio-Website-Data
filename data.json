@@ -41,7 +41,12 @@
             "Name": "Projects"
         },
         {
-            "Name": "Contact"
+            "Name": "Contact",
+            "Email": "ojasbalsaraf@gmail.com",
+            "Phone": "+91 **********",
+            "LinkedInLink": "https://www.linkedin.com/in/ojas-balsaraf-a4227928b/",
+            "GithubLink": "https://github.com/ojas-17",
+            "InstagramLink": "https://www.instagram.com/ojas._17/"
         }
     ]
 }
