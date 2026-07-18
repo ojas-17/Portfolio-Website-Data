@@ -1,4 +1,5 @@
 {
+    "LogoLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784391731/logo_bll2nn.png",
     "Sections": [
         {
             "Name": "Home",
@@ -8,6 +9,7 @@
         {
             "Name": "About",
             "DisplayMessage1": "An enthusiast looking to start a career as an entry-level software engineer or developer in a well-reputed firm. Working on Web dev, data structures and C++. Passionate about new technologies and implementing new ideas.",
+            "UserPhotoLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784391731/user_qf8q76.png",
             "Sections": [
                 {
                     "SectionName": "Technical Skills",
@@ -38,7 +40,79 @@
             ]
         },
         {
-            "Name": "Projects"
+            "Name": "Projects",
+            "Projects": [
+                {
+                    "Title": "Video Streaming App",
+                    "Description": "VideoTube is a comprehensive, full-stack video streaming application inspired by YouTube. It is built with a modern technology stack, featuring a React frontend and a Node.js/Express backend. The platform allows users to register, upload, watch, and interact with video content through likes, comments, and subscriptions.",
+                    "ImageLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784399099/VidioTube_Screenshots_2_wuujwv.png",
+                    "ProjectLink": "https://video-streaming-app-frontend-cyan.vercel.app/",
+                    "IsActive": true
+                },
+                {
+                    "Title": "Hand Detection Projects",
+                    "Description": "Detects hands in real-time to implement various games like ping-pong and touch-the-dot, as well as a Virtual Keyboard.",
+                    "ImageLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784397715/project-1_bwel77.png",
+                    "ProjectLink": "https://ojas-17.github.io/Hand-Detection/",
+                    "IsActive": true
+                },
+                {
+                    "Title": "Brick Breaker Game",
+                    "Description": "Experience nostalgic fun with our addictive brick breaker game built using JavaScript. Smash through bricks and challenge your reflexes in this classic arcade adventure.",
+                    "ImageLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784397823/project-6_v74rnc.png",
+                    "ProjectLink": "https://ojas-17.github.io/Brick-Breaker-Game/",
+                    "IsActive": true
+                },
+                {
+                    "Title": "Weather App",
+                    "Description": "Web App that utilizes javascript to show weather at any location in real-time.",
+                    "ImageLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784397746/project-2_nhv9mn.png",
+                    "ProjectLink": "https://ojas-17.github.io/Weather-App/",
+                    "IsActive": true
+                },
+                {
+                    "Title": "Simple Calculator",
+                    "Description": "Simple Calculator made using HTML, CSS and javascript.",
+                    "ImageLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784397882/project-9_xml0xs.png",
+                    "ProjectLink": "https://ojas-17.github.io/Calculator/",
+                    "IsActive": true
+                },
+                {
+                    "Title": "To-Do List App",
+                    "Description": "A user-friendly to-do list app to keep track of all your tasks.",
+                    "ImageLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784397814/project-5_tizur3.png",
+                    "ProjectLink": "https://to-do-list-app-rosy-phi.vercel.app/",
+                    "IsActive": true
+                },
+                {
+                    "Title": "QR Code Generator",
+                    "Description": "Generates a QR Code for any text or link.",
+                    "ImageLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784397766/project-3_kpgpyo.png",
+                    "ProjectLink": "https://ojas-17.github.io/QR-Code-Generator/",
+                    "IsActive": true
+                },
+                {
+                    "Title": "CRUD App",
+                    "Description": "CRUD application using HTML/CSS and Javascript, enabling efficient data management with create, read, update, and delete functionalities.",
+                    "ImageLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784397794/project-4_ygz62e.png",
+                    "ProjectLink": "https://crud-app-pi-drab.vercel.app/",
+                    "IsActive": true
+                },
+                {
+                    "Title": "Blog Website",
+                    "Description": "Discover captivating content in style on our blog website, meticulously crafted with HTML and CSS for seamless browsing and visually stunning presentation.",
+                    "ImageLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784397863/project-8_advqd0.png",
+                    "ProjectLink": "https://ojas-17.github.io/Blog-Website/",
+                    "IsActive": true
+                },
+                {
+                    "Title": "Handwritten Digit Classification",
+                    "Description": "Classifies handwritten digits using Machine Learning.",
+                    "ImageLink": "https://res.cloudinary.com/daz3h4k3g/image/upload/v1784397836/project-7_lp4x1y.png",
+                    "ProjectLink": "https://ojas-17.github.io/Handwritten-Digits-Classification/",
+                    "IsActive": false
+                }
+            ]
         },
         {
             "Name": "Contact",
@@ -46,7 +120,8 @@
             "Phone": "+91 987*****52",
             "LinkedInLink": "https://www.linkedin.com/in/ojas-balsaraf-a4227928b/",
             "GithubLink": "https://github.com/ojas-17",
-            "InstagramLink": "https://www.instagram.com/ojas._17/"
+            "InstagramLink": "https://www.instagram.com/ojas._17/",
+            "ResumeLink": "https://drive.google.com/file/d/1vHKmXXe9De1NDoEkvZK9_xcJsVhHwib9/view?usp=sharing"
         }
     ]
 }
